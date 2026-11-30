@@ -463,7 +463,7 @@ document.addEventListener('DOMContentLoaded', function () {
     restart();
   })();
 
-  /* ================= 6. Holiday Notice Popup Modal ================= */
+  /* ================= 6. Holiday Notice Popup Modal (DISABLED) =================
   (function initHolidayModal() {
     var modal = document.getElementById('holidayModal');
     if (!modal) return;
@@ -517,5 +517,6 @@ document.addEventListener('DOMContentLoaded', function () {
     // Provide programmatic access if needed
     window.openHolidayModal = openModal;
   })();
+  ============================================================================= */
 
 });
