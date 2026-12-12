@@ -355,7 +355,8 @@ body.site {
 }
 
 .hdr__logo {
-  width: 22%;
+  width: auto;
+  max-width: 320px;
   display: flex;
   align-items: center;
   flex-grow: 0;
@@ -386,7 +387,7 @@ body.site {
 }
 
 .hdr__logo img {
-  height: 66px;
+  height: 68px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -396,10 +397,10 @@ body.site {
 }
 
 @media (max-width: 1024px) {
-  .hdr__logo img { height: 55px; }
+  .hdr__logo img { height: 58px; }
 }
 @media (max-width: 767px) {
-  .hdr__logo img { height: 46px; }
+  .hdr__logo img { height: 48px; }
 }
 
 .nav__list {
