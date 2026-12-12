@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" fill="none">
+  <defs>
+    <linearGradient id="silkBaseBR" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6B370E"/>
+      <stop offset="22%" stop-color="#C98743"/>
+      <stop offset="50%" stop-color="#F6D59B"/>
+      <stop offset="68%" stop-color="#FFF2CC"/>
+      <stop offset="84%" stop-color="#D4924A"/>
+      <stop offset="100%" stop-color="#7B4013"/>
+    </linearGradient>
+
+    <linearGradient id="silkFoldBR2" x1="90%" y1="100%" x2="15%" y2="10%">
+      <stop offset="0%" stop-color="#5A280A" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#B97532" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#F3CA86" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFF5D8" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="silkRimBR" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C48036" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#FFF6D8" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#F4C97D" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D99848" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <radialGradient id="specGlowBR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FFE6A3" stop-opacity="0.6"/>
+      <stop offset="75%" stop-color="#E5A24C" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#E5A24C" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="silkShadowBR" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="-8" dy="-12" stdDeviation="14" flood-color="#0E0301" flood-opacity="0.72"/>
+    </filter>
+    <filter id="softGlowBR" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#silkShadowBR)">
+    <!-- Outer sweeping satin ribbon -->
+    <path d="M 480 340 L 42 340 C 85 245, 165 182, 265 152 C 352 126, 412 72, 480 12 Z"
+          fill="url(#silkBaseBR)"/>
+
+    <!-- Inner sculpted silk fold -->
+    <path d="M 480 340 L 142 340 C 192 252, 268 206, 355 184 C 412 170, 448 135, 480 96 Z"
+          fill="url(#silkFoldBR2)" opacity="0.95"/>
+
+    <!-- Rich bronze fold crease -->
+    <path d="M 118 340 C 165 258, 245 202, 342 172 C 402 154, 444 120, 480 76 L 480 108 C 442 146, 398 176, 336 196 C 248 224, 182 272, 152 340 Z"
+          fill="#4A1D08" opacity="0.52"/>
+
+    <!-- Foreground satin crest -->
+    <path d="M 480 340 L 238 340 C 282 275, 342 238, 412 220 C 442 212, 464 196, 480 176 Z"
+          fill="url(#silkBaseBR)" opacity="0.9"/>
+  </g>
+
+  <!-- Glowing satin edge highlights -->
+  <path d="M 52 332 C 98 242, 174 182, 272 152 C 354 128, 414 78, 472 22"
+        stroke="url(#silkRimBR)" stroke-width="6" stroke-linecap="round" filter="url(#softGlowBR)" opacity="0.85"/>
+  <path d="M 52 332 C 98 242, 174 182, 272 152 C 354 128, 414 78, 472 22"
+        stroke="url(#silkRimBR)" stroke-width="2.4" stroke-linecap="round"/>
+
+  <path d="M 148 334 C 198 256, 272 208, 358 186 C 412 172, 448 138, 476 104"
+        stroke="url(#silkRimBR)" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Specular highlights -->
+  <ellipse cx="176" cy="212" rx="54" ry="24" transform="rotate(-28 176 212)" fill="url(#specGlowBR)" opacity="0.85"/>
+  <ellipse cx="386" cy="108" rx="46" ry="20" transform="rotate(-32 386 108)" fill="url(#specGlowBR)" opacity="0.9"/>
+</svg>

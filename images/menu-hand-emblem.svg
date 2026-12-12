@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 96" width="220" height="96" fill="none">
+  <defs>
+    <linearGradient id="handGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4D0"/>
+      <stop offset="48%" stop-color="#E7BA6A"/>
+      <stop offset="100%" stop-color="#B0732B"/>
+    </linearGradient>
+  </defs>
+  <!-- Sparkle Stars -->
+  <path d="M 52 14 L 55 24 L 65 27 L 55 30 L 52 40 L 49 30 L 39 27 L 49 24 Z" fill="url(#handGold)"/>
+  <path d="M 30 34 L 32 40 L 38 42 L 32 44 L 30 50 L 28 44 L 22 42 L 28 40 Z" fill="url(#handGold)" opacity="0.9"/>
+  <!-- Graceful Manicured Hand Silhouette -->
+  <path d="M 24 82 C 55 62, 86 42, 118 28 C 134 21, 152 16, 168 12" stroke="url(#handGold)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 48 80 C 78 65, 114 48, 146 38 C 162 33, 174 34, 186 38" stroke="url(#handGold)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 78 78 C 106 64, 134 54, 160 52 C 174 51, 184 54, 193 60" stroke="url(#handGold)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 108 77 C 130 68, 150 64, 168 67 C 178 69, 184 73, 190 79" stroke="url(#handGold)" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Almond Manicured Nails -->
+  <path d="M 164 13 C 172 9, 181 9, 184 12 C 179 16, 171 17, 164 13 Z" fill="#FFF3CC"/>
+  <path d="M 183 37 C 192 36, 200 39, 202 43 C 195 45, 188 43, 183 37 Z" fill="#FFF3CC"/>
+  <path d="M 190 59 C 198 60, 204 64, 205 68 C 198 69, 192 66, 190 59 Z" fill="#FFF3CC"/>
+  <path d="M 187 77 C 194 79, 199 83, 199 86 C 193 86, 189 83, 187 77 Z" fill="#FFF3CC"/>
+</svg>

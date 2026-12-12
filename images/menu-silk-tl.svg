@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" width="420" height="320" fill="none">
+  <defs>
+    <!-- Primary Satin Gold Silk Fold -->
+    <linearGradient id="silkBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C4F1A"/>
+      <stop offset="22%" stop-color="#C98743"/>
+      <stop offset="48%" stop-color="#F6D59B"/>
+      <stop offset="68%" stop-color="#FFF2CC"/>
+      <stop offset="82%" stop-color="#D4924A"/>
+      <stop offset="100%" stop-color="#6B370E"/>
+    </linearGradient>
+
+    <!-- Upper Translucent Satin Overlay -->
+    <linearGradient id="silkFold2" x1="10%" y1="0%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#E7B166" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#A86526" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#4A1E08" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Luminous Edge Rim Highlight -->
+    <linearGradient id="silkRim" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8B264" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#FFF6D8" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#F2C276" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C48036" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Specular Starburst Glow -->
+    <radialGradient id="specGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FFE6A3" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#E5A24C" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#E5A24C" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="silkShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="6" dy="14" stdDeviation="12" flood-color="#0E0301" flood-opacity="0.72"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#silkShadow)">
+    <!-- Back sweeping golden satin wave -->
+    <path d="M -20 -20 L 385 -20 C 345 32, 285 68, 205 92 C 122 117, 65 178, -20 282 Z"
+          fill="url(#silkBase)"/>
+
+    <!-- Mid sculpted silk fold -->
+    <path d="M -20 -20 L 290 -20 C 230 28, 175 46, 118 82 C 62 118, 25 182, -20 245 Z"
+          fill="url(#silkFold2)" opacity="0.92"/>
+
+    <!-- Deep shadow crease inside fold -->
+    <path d="M -20 148 C 48 92, 115 62, 198 42 C 252 29, 308 8, 348 -20 L 316 -20 C 268 12, 208 32, 145 50 C 78 70, 26 104, -20 176 Z"
+          fill="#4A1D08" opacity="0.52"/>
+
+    <!-- Top-most champagne highlight wave -->
+    <path d="M -20 -20 L 210 -20 C 165 25, 112 45, 62 78 C 28 100, 4 128, -20 162 Z"
+          fill="url(#silkBase)" opacity="0.88"/>
+  </g>
+
+  <!-- Glowing satin edge highlights -->
+  <path d="M -10 264 C 42 184, 96 122, 178 96 C 258 70, 326 36, 376 -12"
+        stroke="url(#silkRim)" stroke-width="5.5" stroke-linecap="round" filter="url(#softGlow)" opacity="0.8"/>
+  <path d="M -10 264 C 42 184, 96 122, 178 96 C 258 70, 326 36, 376 -12"
+        stroke="url(#silkRim)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <path d="M -10 198 C 38 134, 88 92, 158 68 C 218 48, 268 24, 304 -12"
+        stroke="url(#silkRim)" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Specular highlights along ribbon crest -->
+  <ellipse cx="64" cy="142" rx="48" ry="26" transform="rotate(-38 64 142)" fill="url(#specGlow)" opacity="0.85"/>
+  <ellipse cx="222" cy="76" rx="42" ry="18" transform="rotate(-18 222 76)" fill="url(#specGlow)" opacity="0.7"/>
+</svg>

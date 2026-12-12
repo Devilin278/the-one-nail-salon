@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 56" width="110" height="56" fill="none">
+  <defs>
+    <linearGradient id="leafGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="45%" stop-color="#E7B868"/>
+      <stop offset="100%" stop-color="#A66A24"/>
+    </linearGradient>
+    <linearGradient id="leafGoldAlt" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE9A8"/>
+      <stop offset="55%" stop-color="#D49A48"/>
+      <stop offset="100%" stop-color="#8C5418"/>
+    </linearGradient>
+  </defs>
+  <!-- Graceful stem curving toward the badge -->
+  <path d="M 102 47 C 80 42, 54 32, 16 14" stroke="url(#leafGold)" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Tip leaf -->
+  <path d="M 4 7 C 18 7, 30 13, 35 22 C 21 22, 10 16, 4 7 Z" fill="url(#leafGold)"/>
+  <!-- Upper mid leaf -->
+  <path d="M 38 6 C 48 12, 54 22, 53 31 C 42 26, 36 17, 38 6 Z" fill="url(#leafGoldAlt)"/>
+  <!-- Lower left leaf -->
+  <path d="M 18 32 C 30 27, 44 28, 52 35 C 40 40, 26 39, 18 32 Z" fill="url(#leafGold)"/>
+  <!-- Upper right leaf -->
+  <path d="M 67 16 C 74 23, 78 33, 76 41 C 66 36, 62 26, 67 16 Z" fill="url(#leafGold)"/>
+  <!-- Lower right leaf -->
+  <path d="M 48 45 C 60 39, 73 39, 82 44 C 71 50, 58 51, 48 45 Z" fill="url(#leafGoldAlt)"/>
+</svg>

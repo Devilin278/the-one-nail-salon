@@ -10,37 +10,9 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Allura:400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Archivo:400,500,600,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
-  <style>
-    .filter-bar {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 35px;
-    }
-    .filter-btn {
-      background: var(--bg-card);
-      border: 1.5px solid var(--ink);
-      color: var(--ink);
-      padding: 9px 22px;
-      border-radius: 30px;
-      font-family: "Poppins", sans-serif;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all .3s ease;
-    }
-    .filter-btn:hover, .filter-btn.active {
-      background: var(--ink);
-      color: var(--bg-card);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
-    }
-  </style>
 </head>
 
 <body class="site">
@@ -69,7 +41,7 @@
     <div class="hdr__inner">
       <div class="hdr__logo">
         <a href="index.html" aria-label="The One Nail Salon Silver Spring Home">
-          <img src="images/logo.svg" width="1492" height="640" alt="The One Nail Salon Silver Spring Logo">
+          <img src="images/logo-light.svg" width="1492" height="640" alt="The One Nail Salon Silver Spring Logo">
         </a>
       </div>
 
@@ -110,9 +82,15 @@
   <!-- ==========  SUBHERO  ========== -->
   <main id="content">
     <section class="sec subhero">
+      <img src="images/menu-silk-tl.svg" class="silk-corner silk-corner--tl" alt="" aria-hidden="true">
+      <img src="images/menu-silk-br.svg" class="silk-corner silk-corner--br" alt="" aria-hidden="true">
       <div class="sec__in">
-        <h2 class="subhero__eyebrow">The One Nail Salon &#8226; Silver Spring</h2>
-        <h1 class="subhero__title">Our Gallery</h1>
+        <img src="images/menu-hand-emblem.svg" class="menu-ornament-hand" alt="" aria-hidden="true">
+        <p class="subhero__brand">The One Nail Salon</p>
+        <h2 class="subhero__eyebrow">Silver Spring</h2>
+        <div class="gold-plaque-wrap">
+          <h1 class="subhero__title gold-plaque">Our Gallery</h1>
+        </div>
       </div>
     </section>
 
@@ -153,6 +131,7 @@
 
   <!-- ==========  FOOTER  ========== -->
   <footer class="footer">
+    <img src="images/menu-silk-br.svg" class="silk-corner silk-corner--br" alt="" aria-hidden="true" style="opacity: 0.48;">
     <div class="footer__row">
       <div class="footer__col footer__col--about">
         <h2 class="footer__h2">About Us</h2>
@@ -283,8 +262,8 @@
             <input type="text" id="bookNotes" class="form-input" placeholder="e.g. Lena, custom nail art, extra massage">
           </div>
           <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Confirm Booking Request</button>
-          <p style="text-align: center; font-size: 0.85rem; color: #777; margin: 8px 0 0;">
-            Prefer to speak directly? Call us anytime at <a href="tel:+13015928888" style="color: var(--gold); font-weight: 600;">(301) 592-8888</a>.
+          <p style="text-align: center; font-size: 0.85rem; color: var(--cream-soft); margin: 8px 0 0;">
+            Prefer to speak directly? Call us anytime at <a href="tel:+13015928888" style="color: var(--gold-light); font-weight: 600;">(301) 592-8888</a>.
           </p>
         </form>
 
@@ -292,8 +271,8 @@
           <div class="booking-success__icon">
             <svg viewBox="0 0 512 512"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg>
           </div>
-          <h3 style="margin: 0; color: #2e7d32; font-size: 1.4rem;">Appointment Request Received!</h3>
-          <p style="margin: 10px 0 0; color: #444; line-height: 1.5;">
+          <h3 style="margin: 0; color: var(--gold-light); font-size: 1.4rem;">Appointment Request Received!</h3>
+          <p style="margin: 10px 0 0; color: var(--cream-muted); line-height: 1.5;">
             Thank you for choosing <strong>The One Nail Salon</strong>. Our front desk team in Silver Spring will confirm your booking shortly.
           </p>
           <a href="tel:+13015928888" class="btn" style="margin-top: 18px; display: inline-block;">Call Salon: (301) 592-8888</a>
