@@ -2534,6 +2534,10 @@ body.site {
   border: 1.5px solid var(--gold-border-strong);
 }
 
+.holiday-modal__dialog--wide {
+  max-width: 640px;
+}
+
 .holiday-modal.is-visible .holiday-modal__dialog { transform: scale(1); }
 
 .holiday-modal__close-corner {

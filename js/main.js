@@ -519,4 +519,56 @@ document.addEventListener('DOMContentLoaded', function () {
   })();
   ============================================================================= */
 
+  /* ================= 7. Service Pricing Update Popup Modal ================= */
+  (function initPricingNoticeModal() {
+    var modal = document.getElementById('pricingNoticeModal');
+    if (!modal) return;
+
+    var closeX = document.getElementById('pricingNoticeCloseX');
+    var closeBtn = document.getElementById('pricingNoticeCloseBtn');
+    var overlay = document.getElementById('pricingNoticeOverlay');
+    var storageKey = 'the_one_pricing_notice_2026_dismissed';
+
+    function openModal() {
+      modal.classList.add('is-visible');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal() {
+      modal.classList.remove('is-visible');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      try {
+        sessionStorage.setItem(storageKey, 'true');
+      } catch (e) {
+        // Fallback if sessionStorage is unavailable/restricted
+      }
+    }
+
+    var isDismissed = false;
+    try {
+      isDismissed = sessionStorage.getItem(storageKey) === 'true';
+    } catch (e) {
+      isDismissed = false;
+    }
+
+    if (!isDismissed) {
+      setTimeout(openModal, 450);
+    }
+
+    if (closeX) closeX.addEventListener('click', closeModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (overlay) overlay.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('is-visible')) {
+        closeModal();
+      }
+    });
+
+    window.openPricingNoticeModal = openModal;
+  })();
+
 });
